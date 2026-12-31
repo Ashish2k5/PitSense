@@ -1,0 +1,39 @@
+{
+  "timestamp": "2026-10-08T21:35:00+05:30",
+  "document_title": "Pre-Training Activation Stability Predictions and Derivations",
+  "status": "FROZEN_BEFORE_TRAINING_INSPECTION",
+  "mathematical_framework": {
+    "recurrent_step_equation": "h_t = f(W h_{t-1} + U x_t + b)",
+    "pre_activation": "a_t = W h_{t-1} + U x_t + b",
+    "step_jacobian": "J_t = \\partial h_t / \\partial h_{t-1} = \\text{diag}(f'(a_t)) \\cdot W",
+    "recurrent_initialization": "W = g \\cdot Q, Q^T Q = I",
+    "spectral_norm_W": "\\sigma_{\\max}(W) = g",
+    "sub_multiplicative_bound": "\\| \\prod_{t=1}^T J_t \\|_2 \\le (\\gamma \\cdot g)^T",
+    "gamma_definition": "\\gamma = \\sup |f'|",
+    "finite_time_lyapunov_exponent": "\\lambda_T = (1/T) \\ln \\| J_T \\cdots J_1 \\|_2",
+    "gradient_ratio_definition": "GradRatio = \\| \\partial h_T / \\partial h_1 \\|_F / \\| \\partial h_1 / \\partial h_1 \\|_F"
+  },
+  "activation_derivative_bounds": {
+    "relu": {
+      "gamma": 1.0,
+      "bound_g_1_0_T_10": 1.0
+    },
+    "tanh": {
+      "gamma": 1.0,
+      "bound_g_1_0_T_10": 1.0
+    },
+    "swish": {
+      "gamma": 1.09984,
+      "bound_g_1_0_T_10": 2.5896
+    },
+    "gelu": {
+      "gamma": 1.1289,
+      "bound_g_1_0_T_10": 3.3546
+    }
+  },
+  "pre_training_predictions": {
+    "theoretical_bound_ranking": "GELU (3.355) > Swish (2.590) > Tanh (1.000) == ReLU (1.000) for g = 1.0, T = 10",
+    "empirical_initialization_prediction": "On real zero-centered telemetry, ReLU and tanh empirical Lyapunov exponents will be negative (contracting), with ReLU experiencing dead units. GELU and Swish will exhibit higher empirical Lyapunov exponents than tanh/ReLU. The theoretical bound is an upper envelope, not an empirical equality.",
+    "performance_hypothesis": "Gated models (GRU, LSTM) will outperform vanilla RNNs on macro-F1. Among vanilla RNNs, smooth activations (GELU, Swish) will show better gradient retention than saturating tanh across 10 bins."
+  }
+}

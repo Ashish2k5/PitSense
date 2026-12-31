@@ -1,0 +1,44 @@
+EventID,Driver,PitLap,PrePitLap,PrePitValid,InLapValid,PosWindows_v1_Imminent,PosWindows_v2_PrimaryPureNext,Exclusion_Note
+VER_L17,VER,17,16.0,True,True,2,1,Standard stop
+VER_L37,VER,37,36.0,True,True,2,1,Standard stop
+PER_L12,PER,12,11.0,True,True,2,1,Standard stop
+PER_L36,PER,36,35.0,True,True,2,1,Standard stop
+SAI_L14,SAI,14,13.0,True,True,2,1,Standard stop
+SAI_L35,SAI,35,34.0,True,True,2,1,Standard stop
+LEC_L11,LEC,11,10.0,True,True,2,1,Standard stop
+LEC_L34,LEC,34,33.0,True,True,2,1,Standard stop
+RUS_L11,RUS,11,10.0,True,True,2,1,Standard stop
+RUS_L31,RUS,31,30.0,True,True,2,1,Standard stop
+NOR_L13,NOR,13,12.0,True,True,2,1,Standard stop
+NOR_L33,NOR,33,32.0,True,True,2,1,Standard stop
+HAM_L12,HAM,12,11.0,True,True,2,1,Standard stop
+HAM_L33,HAM,33,32.0,True,True,2,1,Standard stop
+PIA_L12,PIA,12,11.0,True,True,2,1,Standard stop
+PIA_L34,PIA,34,33.0,True,True,2,1,Standard stop
+ALO_L15,ALO,15,14.0,True,True,2,1,Standard stop
+ALO_L41,ALO,41,40.0,True,True,2,1,Standard stop
+STR_L9,STR,9,8.0,True,True,2,1,Standard stop
+STR_L27,STR,27,26.0,True,True,2,1,Standard stop
+ZHO_L9,ZHO,9,8.0,True,True,2,1,Standard stop
+ZHO_L28,ZHO,28,27.0,True,True,2,1,Standard stop
+MAG_L11,MAG,11,10.0,True,True,2,1,Standard stop
+MAG_L32,MAG,32,31.0,True,True,2,1,Standard stop
+RIC_L13,RIC,13,12.0,True,True,2,1,Standard stop
+RIC_L35,RIC,35,34.0,True,True,2,1,Standard stop
+TSU_L14,TSU,14,13.0,True,True,2,1,Standard stop
+TSU_L34,TSU,34,33.0,True,True,2,1,Standard stop
+ALB_L15,ALB,15,14.0,True,True,2,1,Standard stop
+ALB_L36,ALB,36,35.0,True,True,2,1,Standard stop
+HUL_L1,HUL,1,,False,True,1,0,Lap 1 stop: no prior lap
+HUL_L20,HUL,20,19.0,True,True,2,1,Standard stop
+HUL_L41,HUL,41,40.0,True,True,2,1,Standard stop
+OCO_L10,OCO,10,9.0,True,True,2,1,Standard stop
+OCO_L30,OCO,30,29.0,True,True,2,1,Standard stop
+GAS_L12,GAS,12,11.0,True,True,2,1,Standard stop
+GAS_L31,GAS,31,30.0,True,True,2,1,Standard stop
+GAS_L43,GAS,43,42.0,True,True,2,1,Standard stop
+BOT_L12,BOT,12,11.0,True,True,2,1,Standard stop
+BOT_L30,BOT,30,29.0,True,True,2,1,Standard stop
+SAR_L10,SAR,10,9.0,True,False,1,1,Lap 10 NaT: in-lap excluded
+SAR_L28,SAR,28,27.0,True,True,2,1,Standard stop
+SAR_L40,SAR,40,39.0,True,True,2,1,Standard stop

@@ -1,0 +1,8 @@
+{
+  "test_prevalence": 0.035398230088495575,
+  "shuffled_pr_auc_mean": 0.0464041866902805,
+  "shuffled_pr_auc_std": 0.03193468794331407,
+  "true_model_pr_auc": 0.17230731601330054,
+  "driver_overlap": 0,
+  "note": "Label-shuffling sanity check yields PR-AUC near test prevalence (0.0354), confirming chance-level scoring under random test labels (0% driver overlap; does not by itself prove absence of feature leakage)."
+}

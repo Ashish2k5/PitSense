@@ -1,0 +1,89 @@
+{
+  "method": "TreeSHAP (Random Forest on Train-fold-fitted 60-dim features)",
+  "background_set": "Training fold 0 only (no leakage)",
+  "global_channel_importance": {
+    "Speed": 0.1434360075102348,
+    "Throttle": 0.05724917962733773,
+    "Brake": 0.06585388971093874,
+    "nGear": 0.08920513121124084,
+    "RPM": 0.037212701970516474,
+    "DistanceDelta_m": 0.10269650069872581
+  },
+  "temporal_bin_importance": {
+    "Bin_0_0-10s": 0.021130695946915027,
+    "Bin_1_10-20s": 0.05287761786190361,
+    "Bin_2_20-30s": 0.01744118493210788,
+    "Bin_3_30-40s": 0.06289182108208019,
+    "Bin_4_40-50s": 0.03557819969605318,
+    "Bin_5_50-60s": 0.12178875814784834,
+    "Bin_6_60-70s": 0.02882659791109459,
+    "Bin_7_70-80s": 0.031655566030514094,
+    "Bin_8_80-90s": 0.0689857689133371,
+    "Bin_9_90-100s": 0.05447720020714039
+  },
+  "worked_cases": {
+    "true_positive_example": {
+      "test_idx": 9,
+      "prob": 0.6800647824408927,
+      "top_attributions": [
+        {
+          "feature": "Speed_Bin3",
+          "value": -0.214499409854681,
+          "shap_value": 0.029716681908824316
+        },
+        {
+          "feature": "nGear_Bin5",
+          "value": -0.8508621522714477,
+          "shap_value": 0.02614864148574469
+        },
+        {
+          "feature": "Speed_Bin1",
+          "value": -1.1694168039707322,
+          "shap_value": 0.023940625351873614
+        },
+        {
+          "feature": "Speed_Bin5",
+          "value": -1.1130081406591645,
+          "shap_value": 0.01978016944810597
+        },
+        {
+          "feature": "RPM_Bin3",
+          "value": 0.03317120057454096,
+          "shap_value": 0.015613454634766849
+        }
+      ]
+    },
+    "false_positive_example": {
+      "test_idx": 4,
+      "prob": 0.6847854223419616,
+      "top_attributions": [
+        {
+          "feature": "Speed_Bin3",
+          "value": -0.18399294657210133,
+          "shap_value": 0.02848568659929504
+        },
+        {
+          "feature": "nGear_Bin5",
+          "value": -0.9988568051004452,
+          "shap_value": 0.026300284662177695
+        },
+        {
+          "feature": "Speed_Bin1",
+          "value": -1.0989630602158713,
+          "shap_value": 0.023540934721438273
+        },
+        {
+          "feature": "Speed_Bin5",
+          "value": -1.2525637151564157,
+          "shap_value": 0.023370546282685544
+        },
+        {
+          "feature": "Throttle_Bin1",
+          "value": 0.3274444349447464,
+          "shap_value": 0.015515270063141191
+        }
+      ]
+    }
+  },
+  "limitations_note": "TreeSHAP treats flattened 10x6 telemetry as independent dimensions, omitting recurrent sequential dependencies. DistanceDelta_m is the per-bin distance gap against the causal reference lap, not a cumulative sum."
+}

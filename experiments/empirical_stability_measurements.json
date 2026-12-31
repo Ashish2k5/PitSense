@@ -1,0 +1,118 @@
+{
+  "relu": {
+    "g_0.8": {
+      "empirical_mean_lambda_T": -0.4331221396395685,
+      "empirical_std_lambda_T": 0.025691465285249977,
+      "empirical_mean_grad_ratio": 0.00632572817164551,
+      "empirical_std_grad_ratio": 0.001408186737633788,
+      "theoretical_gamma": 1.0,
+      "theoretical_bound_T10": 0.10737418240000006,
+      "active_units_fraction": 0.516609375
+    },
+    "g_1.0": {
+      "empirical_mean_lambda_T": -0.3102573597633677,
+      "empirical_std_lambda_T": 0.027108869427240962,
+      "empirical_mean_grad_ratio": 0.015128361944741965,
+      "empirical_std_grad_ratio": 0.0038486219125911467,
+      "theoretical_gamma": 1.0,
+      "theoretical_bound_T10": 1.0,
+      "active_units_fraction": 0.414796875
+    },
+    "g_1.2": {
+      "empirical_mean_lambda_T": -0.07002322854203842,
+      "empirical_std_lambda_T": 0.024630892533544266,
+      "empirical_mean_grad_ratio": 0.14809623700870214,
+      "empirical_std_grad_ratio": 0.03204654273765446,
+      "theoretical_gamma": 1.0,
+      "theoretical_bound_T10": 6.191736422399997,
+      "active_units_fraction": 0.47178125
+    }
+  },
+  "tanh": {
+    "g_0.8": {
+      "empirical_mean_lambda_T": -0.3716922324065281,
+      "empirical_std_lambda_T": 0.03587001945974841,
+      "empirical_mean_grad_ratio": 0.016421333717394283,
+      "empirical_std_grad_ratio": 0.003634791815754518,
+      "theoretical_gamma": 1.0,
+      "theoretical_bound_T10": 0.10737418240000006,
+      "active_units_fraction": 1.0
+    },
+    "g_1.0": {
+      "empirical_mean_lambda_T": -0.17459161011800364,
+      "empirical_std_lambda_T": 0.034642797649395,
+      "empirical_mean_grad_ratio": 0.08604025752450836,
+      "empirical_std_grad_ratio": 0.017770963352085545,
+      "theoretical_gamma": 1.0,
+      "theoretical_bound_T10": 1.0,
+      "active_units_fraction": 1.0
+    },
+    "g_1.2": {
+      "empirical_mean_lambda_T": -0.021978665179596176,
+      "empirical_std_lambda_T": 0.036798954018801046,
+      "empirical_mean_grad_ratio": 0.28430609156857534,
+      "empirical_std_grad_ratio": 0.053309012984451835,
+      "theoretical_gamma": 1.0,
+      "theoretical_bound_T10": 6.191736422399997,
+      "active_units_fraction": 1.0
+    }
+  },
+  "swish": {
+    "g_0.8": {
+      "empirical_mean_lambda_T": -0.670949337426982,
+      "empirical_std_lambda_T": 0.03443337355005135,
+      "empirical_mean_grad_ratio": 0.0007654369185626846,
+      "empirical_std_grad_ratio": 0.00028236024440545405,
+      "theoretical_gamma": 1.09984,
+      "theoretical_bound_T10": 0.2780961487291832,
+      "active_units_fraction": 1.0
+    },
+    "g_1.0": {
+      "empirical_mean_lambda_T": -0.43744454250620907,
+      "empirical_std_lambda_T": 0.02101796593522387,
+      "empirical_mean_grad_ratio": 0.0053393063139528215,
+      "empirical_std_grad_ratio": 0.0011533247628772209,
+      "theoretical_gamma": 1.09984,
+      "theoretical_bound_T10": 2.589972212251118,
+      "active_units_fraction": 1.0
+    },
+    "g_1.2": {
+      "empirical_mean_lambda_T": -0.24847963584842184,
+      "empirical_std_lambda_T": 0.025064331176886334,
+      "empirical_mean_grad_ratio": 0.03271361502929732,
+      "empirical_std_grad_ratio": 0.0064609501536610275,
+      "theoretical_gamma": 1.09984,
+      "theoretical_bound_T10": 16.036425279599143,
+      "active_units_fraction": 1.0
+    }
+  },
+  "gelu": {
+    "g_0.8": {
+      "empirical_mean_lambda_T": -0.5719969069278528,
+      "empirical_std_lambda_T": 0.03327445450008316,
+      "empirical_mean_grad_ratio": 0.001709613890017781,
+      "empirical_std_grad_ratio": 0.0005990662305692715,
+      "theoretical_gamma": 1.1289,
+      "theoretical_bound_T10": 0.3609562784580713,
+      "active_units_fraction": 1.0
+    },
+    "g_1.0": {
+      "empirical_mean_lambda_T": -0.3512750014137084,
+      "empirical_std_lambda_T": 0.022690813684328907,
+      "empirical_mean_grad_ratio": 0.010359045910676703,
+      "empirical_std_grad_ratio": 0.0017865537066481152,
+      "theoretical_gamma": 1.1289,
+      "theoretical_bound_T10": 3.361667305771925,
+      "active_units_fraction": 1.0
+    },
+    "g_1.2": {
+      "empirical_mean_lambda_T": -0.16817089307559263,
+      "empirical_std_lambda_T": 0.026747896289577737,
+      "empirical_mean_grad_ratio": 0.06353999025074965,
+      "empirical_std_grad_ratio": 0.013885724263868174,
+      "theoretical_gamma": 1.1289,
+      "theoretical_bound_T10": 20.814557897139284,
+      "active_units_fraction": 1.0
+    }
+  }
+}
